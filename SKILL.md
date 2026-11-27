@@ -11,6 +11,12 @@ Built by Dr Alfie Gordon — dralfiegordon.com
 
 ---
 
+## Welcome and first use
+
+For a first-use or getting-started request, read [the welcome flow](references/onboarding.md). Show its short, attributed welcome from Alfie, explain what the user will have at the end, then begin with one relevant question. The welcome is a note from the creator; the assistant must not claim to be Alfie. Live testing, storage and alerts remain subject to the capabilities and choices described below.
+
+For a supplied topic or query, reuse it and ask the next genuinely missing question. Skip the introduction for returning work, a request to skip onboarding or a focused revision. Do not repeat the creator invitation, require a social connection or create an automation during onboarding. The welcome starts when the skill is used, not when its files are installed.
+
 ## Before you start
 
 Use an available PubMed connector, the public PubMed website, or an authorised NCBI search tool. Check the capabilities actually available; do not invent connector names, installation steps, pricing or account requirements. If live access is unavailable, prepare a clearly labelled untested draft and explain how to test it. Never report invented counts or schedule an untested query.
@@ -23,7 +29,7 @@ Use general research topics, not identifiable patient or client information, in 
 
 ## How to run this
 
-Seven phases. **Work through them one at a time.** Ask, wait for the answer, then move on. Do not batch the questions — the whole value of this skill is that each answer shapes the next question.
+Seven phases. **Work through the relevant phases one at a time.** Ask one question, wait for the answer, then move on. Reuse answers, queries and decisions already supplied; do not force a returning user through the full interview for a focused revision. Do not batch the questions — each answer should shape the next question. Storage and scheduling are optional; a request for a query alone can finish after testing and calibration.
 
 Keep it conversational. The user is a practitioner, not a librarian. Never make them feel they should already know the syntax; that's your job, and explaining it as you go is part of the deliverable.
 

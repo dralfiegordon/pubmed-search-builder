@@ -16,7 +16,15 @@ By [Dr Alfie Gordon](https://dralfiegordon.com).
 
 Download this repository and place its folder at `.agents/skills/pubmed-search-builder/` in your Codex project. `SKILL.md` should sit directly inside that folder.
 
-Then ask:
+For a guided start, ask:
+
+> Use $pubmed-search-builder and walk me through getting started.
+
+You’ll receive a short **“Hey, Alfie here”** welcome from the creator, an explanation of what you’ll have at the end, and one opening question about your research interest. Your assistant then guides you through building and refining the search one question at a time. No knowledge of search syntax is expected. See the [onboarding experience](references/onboarding.md).
+
+The welcome starts when you use the skill, not automatically upon installation. You can skip it, bring an existing query, or stop with the query without setting up storage or alerts.
+
+If you already have a topic, ask:
 
 > Use $pubmed-search-builder to help me track research on recovery in endurance athletes. Build and test the search with me before setting up any alerts.
 
@@ -37,6 +45,10 @@ The workflow references the [PubMed User Guide](https://pubmed.ncbi.nlm.nih.gov/
 ## Release status
 
 The supplied instructions have been reviewed and packaged for sharing. This release has no executable scripts or scheduled tasks. A complete live interview-and-alert workflow has not been tested as part of packaging.
+
+## Connect with Alfie
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/alfiegordon/) if you find the skill useful or want to share what you’re researching. Connecting is optional; no research topics or usage information are reported to the creator.
 
 ## Licence
 

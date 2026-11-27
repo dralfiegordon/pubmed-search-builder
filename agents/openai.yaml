@@ -1,4 +1,4 @@
 interface:
   display_name: "PubMed Search Builder"
   short_description: "Build and test personalised PubMed literature searches"
-  default_prompt: "Use $pubmed-search-builder to build and test a PubMed search for my research topic."
+  default_prompt: "Use $pubmed-search-builder to walk me through getting started, explain what I will have at the end, and help me build a search one question at a time."
