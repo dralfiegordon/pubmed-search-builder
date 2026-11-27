@@ -1,5 +1,7 @@
 # PubMed Search Builder
 
+![ PubMed Search Builder — Dr Alfie Gordon](assets/promo/cover.jpg)
+
 Turn a research topic into a clear, tested PubMed search and an optional recurring alert.
 
 By [Dr Alfie Gordon](https://dralfiegordon.com).
